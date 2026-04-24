@@ -1,0 +1,24 @@
+Test Case 1 — Linux System Audit & User Management Commands
+
+whoami
+id
+who
+w
+last
+uname -a
+hostname
+uptime
+sudo groupadd developers
+sudo groupadd qa
+cat /etc/group
+grep 'developers\|qa' /etc/group
+sudo useradd -m -g developers aman
+sudo useradd -m -g developers ritu
+sudo useradd -m -g qa karan
+id aman
+id ritu
+id karan
+who | grep ritu
+sudo pkill -u ritu
+sudo userdel -r ritu
+id ritu
